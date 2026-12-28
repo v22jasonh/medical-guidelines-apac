@@ -33,8 +33,15 @@
 核心文件是 `skills/medical-guidelines-apac/SKILL.md`（Agent Skills 格式）
 与 `references/SOURCE_MATRIX.md`（官方来源矩阵）。各平台适配见 `adapters/`：
 
-- **Muse / Muse / 支持 Agent Skills 的工具**：把
-  `skills/medical-guidelines-apac/` 整个目录放进技能目录即可。
+- **Codex / Muse / 支持 Agent Skills 的工具**：用仓库自带安装脚本，
+  不要手动拼路径（手动 Copy-Item 容易因目标目录不存在或重名报
+  `os error 267 目录名称无效`）：
+  - Windows PowerShell：`powershell -ExecutionPolicy Bypass -File install.ps1`
+    （默认装到 `%USERPROFILE%\.agents\skills`，Codex 用户级技能目录；
+    加 `-Target Muse` 装到 `%USERPROFILE%\.Muse\skills`）
+  - macOS/Linux：`bash install.sh`（加参数 `Muse` 同理）
+  - 脚本会克隆到唯一临时目录、校验 SKILL.md、覆盖旧版本、清理临时文件。
+    装完重启 Codex/Muse 即可加载。
 - **ChatGPT / Codex**：用 `adapters/AGENTS.md`（项目指令）或把
   `adapters/system-prompt.md` 贴进自定义 GPT / 项目说明。
 - **Cursor / Windsurf / 通义灵码等 AI 编程工具**：`adapters/cursor-rules.mdc`
