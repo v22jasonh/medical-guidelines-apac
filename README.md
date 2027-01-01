@@ -22,7 +22,7 @@
 | WHO | WHO 指南、基本药物清单、ICD | — |
 | 日本 | Mindsガイドラインライブラリ、各学会 | PMDA 添付文書 |
 | 韩国 | KoMGI、KAMS、各专科协会 | MFDS 의약품안전나라 |
-| 香港 | 医管局、卫生署 | 卫生署药物办公室 |
+| 香港 | 医管局、卫生署 | 卫生署药械监管中心（CMPR） |
 | 台湾 | 卫福部、各医学会 | TFDA 药品许可证 |
 
 影像专项：ACR Appropriateness Criteria、RCR iRefer、ESR、K-CIG、
@@ -65,4 +65,4 @@ DISCLAIMER.md
 
 ## 版本
 
-当前 v0.3.0（2026-12-28）。版本记录见 SKILL.md 文件头 metadata。
+当前 v0.4.0（2027-01-01）。版本记录见 SKILL.md 文件头 metadata。
