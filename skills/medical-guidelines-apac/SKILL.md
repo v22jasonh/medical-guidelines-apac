@@ -3,16 +3,16 @@ name: medical-guidelines-apac
 description: >-
   检索、核验并对比中国大陆、美国、英国、欧盟、WHO、日本、韩国、香港、台湾的医疗指南与药品信息：
   各地官方指南来源（CSCO/中华医学会、NCCN/AHA/ACC/ADA、NICE/NHS/SIGN、ESC/ESMO/EASL/EMA、WHO、
-  Mindsガイドラインライブラリ、KoMGI/KAMS、香港医管局/卫生署、台湾卫福部/各医学会），
+  Mindsガイドラインライブラリ、KoMGI/KAMS、香港医管局/卫生署药械监管中心（CMPR）、台湾卫福部/各医学会），
   医学影像指南（ACR Appropriateness Criteria、K-CIG、日本画像診断ガイドライン、
   RCR iRefer），药品说明书与相互作用（英国 BNF/MHRA），以及中国仿制药质量和
   疗效一致性评价通过情况（《中国上市药品目录集》/CDE/NMPA 现查）。用于查某病在各地的
   指南推荐差异、某药是否通过一致性评价/是否参比制剂、影像检查适应证与辐射剂量等问题。
 metadata:
   author: Jason + Muse
-  version: "0.3.0"
+  version: "0.4.0"
   language: zh-CN
-  updated: "2026-12-28"
+  updated: "2027-01-01"
 ---
 
 # 中美英欧日韩港台+WHO 医疗指南 + 中国药品一致性评价
@@ -73,7 +73,8 @@ metadata:
 说明书以各地官方为准：中国 NMPA 说明书、美国 FDA label（DailyMed）、
 英国 MHRA 的 SmPC/PIL 与 BNF（British National Formulary，剂量与相互作用的
 英国临床标准）、欧盟 EMA 的 EPAR/SmPC、日本 PMDA 添付文書、韩国 MFDS 의약품안전나라、
-香港卫生署药物办公室、台湾 TFDA 药品许可证。相互作用、禁忌、特殊人群剂量逐项标注来源法域，
+香港卫生署药械监管中心（CMPR，2026-12-07 成立，原药物办公室
+药品注册职能转入；注册药品数据库仍经卫生署入口查询）、台湾 TFDA 药品许可证。相互作用、禁忌、特殊人群剂量逐项标注来源法域，
 各地说明书不一致时并列呈现，不合并成一条。
 
 ## 输出模板
